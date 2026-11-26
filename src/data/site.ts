@@ -6,7 +6,7 @@ export const WHATSAPP_NUMBER = "5511950277401"
 
 export const WHATSAPP_ORCAMENTO =
   `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
-    "Olá, vi seu site de guincho e gostaria de mais informações.\n\n[Envie essa mensagem para iniciar o orçamento]"
+    "Olá! Preciso de um guincho.\n\nLocal do veículo (rua, bairro, cidade):\nDestino:\nModelo e placa:\nO que aconteceu:"
   )}`
 
 export const BASE_CIDADE =
