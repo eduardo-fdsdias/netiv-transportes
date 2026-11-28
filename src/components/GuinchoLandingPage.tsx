@@ -218,7 +218,7 @@ export function GuinchoLandingPage({ pathname = '/guincho-agora' }: GuinchoLandi
           <div className="tow-shell tow-hero-grid">
             <div className="tow-hero-copy">
               <p className="tow-eyebrow"><span /> Atendimento 24 horas • Netiv Transportes</p>
-              <h1><em>{heroTitle}</em><br />Fale direto com a Netiv.</h1>
+              <h1><em>{heroTitle}</em><br className="tow-h1-br" /><span className="tow-h1-sub">Fale direto com a Netiv.</span></h1>
               <p className="tow-hero-lead">{heroLead}</p>
 
               <ul className="tow-check-list" aria-label="Diferenciais">
