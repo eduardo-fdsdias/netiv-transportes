@@ -15,8 +15,11 @@ import {
   X,
 } from 'lucide-react'
 import '../GuinchoLandingPage.css'
-import atendimentoCarro from '../assets/atendimento-carro.webp'
-import atendimentoNoturno from '../assets/atendimento-noturno.webp'
+import fotoVan from '../assets/van-sprinter.webp'
+import fotoPorsche from '../assets/porsche-cayenne.webp'
+import fotoDuster from '../assets/renault-duster.webp'
+import fotoChuva from '../assets/journey-chuva.webp'
+import fotoNoite from '../assets/noite-gol-moto.webp'
 import atendimentoUtilitario from '../assets/atendimento-utilitario.webp'
 import regions from '../data/regions.json'
 import {
@@ -284,9 +287,11 @@ export function GuinchoLandingPage({ pathname = '/guincho-agora' }: GuinchoLandi
               </a>
             </div>
             <div className="tow-gallery">
-              <figure className="tow-gallery-main"><img src={atendimentoCarro} alt="Guincho Netiv transportando um carro no ABC Paulista" loading="lazy" /></figure>
-              <figure><img src={atendimentoNoturno} alt="Atendimento noturno realizado pelo guincho Netiv" loading="lazy" /></figure>
-              <figure><img src={atendimentoUtilitario} alt="Transporte de utilitário realizado pela Netiv Transportes" loading="lazy" /></figure>
+              <figure className="tow-gallery-main"><img src={fotoVan} alt="Guincho plataforma da Netiv transportando uma van no ABC Paulista" width="1000" height="562" loading="lazy" /></figure>
+              <figure><img src={fotoPorsche} alt="Guincho plataforma transportando um SUV com cuidado" width="1000" height="562" loading="lazy" /></figure>
+              <figure><img src={fotoDuster} alt="Guincho Netiv transportando uma SUV Renault Duster" width="1000" height="562" loading="lazy" /></figure>
+              <figure><img src={fotoChuva} alt="Atendimento de guincho sob chuva, transportando um SUV" width="1000" height="562" loading="lazy" /></figure>
+              <figure><img src={fotoNoite} alt="Atendimento noturno de guincho com carro e moto na plataforma" width="1000" height="562" loading="lazy" /></figure>
             </div>
           </div>
         </section>
