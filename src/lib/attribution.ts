@@ -104,38 +104,31 @@ export const readTrafficAttribution = (): TrafficAttribution => {
   return DEFAULT_ATTRIBUTION
 }
 
+const QUALIFY_DETAILS =
+  "\n\nPara agilizar o atendimento, me informe:\nLocal do veículo (rua, bairro, cidade):\nDestino:\nModelo e placa:\nO que aconteceu:"
+
 export const whatsAppSourceMessage = (attribution: TrafficAttribution): string => {
-  if (attribution.analyticsValue.startsWith("google_ads")) {
-    return "Olá, vi seu anúncio de guincho no Google Ads e gostaria de mais informações.\n\n[Envie essa mensagem para iniciar o orçamento]"
+  const value = attribution.analyticsValue
+
+  if (value.startsWith("google_ads")) {
+    return "Olá! Preciso de um guincho (vim pelo anúncio do Google)." + QUALIFY_DETAILS
   }
 
-  if (attribution.analyticsValue === "instagram_ads") {
-    return "Olá, vi seu anúncio de guincho no Instagram e gostaria de mais informações.\n\n[Envie essa mensagem para iniciar o orçamento]"
+  if (value === "instagram_ads" || value === "instagram_social") {
+    return "Olá! Preciso de um guincho (vim pelo Instagram)." + QUALIFY_DETAILS
   }
 
-  if (attribution.analyticsValue === "facebook_ads") {
-    return "Olá, vi seu anúncio de guincho no Facebook e gostaria de mais informações.\n\n[Envie essa mensagem para iniciar o orçamento]"
+  if (value === "facebook_ads" || value === "facebook_social") {
+    return "Olá! Preciso de um guincho (vim pelo Facebook)." + QUALIFY_DETAILS
   }
 
-  if (attribution.analyticsValue === "paid_social") {
-    return "Olá, vi seu anúncio de guincho nas redes sociais e gostaria de mais informações.\n\n[Envie essa mensagem para iniciar o orçamento]"
+  if (value === "paid_social" || value === "social_media") {
+    return "Olá! Preciso de um guincho (vim pelas redes sociais)." + QUALIFY_DETAILS
   }
 
-  if (attribution.analyticsValue === "instagram_social") {
-    return "Olá, vi seu serviço de guincho no Instagram e gostaria de mais informações.\n\n[Envie essa mensagem para iniciar o orçamento]"
+  if (value === "google_organic") {
+    return "Olá! Preciso de um guincho (vim pelo Google)." + QUALIFY_DETAILS
   }
 
-  if (attribution.analyticsValue === "facebook_social") {
-    return "Olá, vi seu serviço de guincho no Facebook e gostaria de mais informações.\n\n[Envie essa mensagem para iniciar o orçamento]"
-  }
-
-  if (attribution.analyticsValue === "social_media") {
-    return "Olá, vi seu serviço de guincho nas redes sociais e gostaria de mais informações.\n\n[Envie essa mensagem para iniciar o orçamento]"
-  }
-
-  if (attribution.analyticsValue === "google_organic") {
-    return "Olá, vi seu anúncio de guincho no Google e gostaria de mais informações.\n\n[Envie essa mensagem para iniciar o orçamento]"
-  }
-
-  return "Olá, vi seu site de guincho e gostaria de mais informações.\n\n[Envie essa mensagem para iniciar o orçamento]"
+  return "Olá! Preciso de um guincho." + QUALIFY_DETAILS
 }
