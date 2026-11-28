@@ -156,6 +156,7 @@
 
 .tow-floating-whatsapp { position: fixed; right: 22px; bottom: 22px; z-index: 90; min-height: 56px; display: flex; align-items: center; gap: 10px; padding: 0 19px; color: #fff !important; background: var(--tow-green); border-radius: 999px; box-shadow: 0 14px 35px rgba(0,0,0,.25); font-weight: 850; font-size: .86rem; }
 .tow-floating-whatsapp svg { width: 24px; height: 24px; }
+.tow-floating-call { display: none; }
 
 @media (max-width: 900px) {
   .tow-header-inner { min-height: 76px; }
@@ -184,8 +185,8 @@
   .tow-brand-mark { width: 42px; height: 42px; }
   .tow-brand strong { font-size: 1.38rem; }
   .tow-brand small { font-size: .54rem; }
-  .tow-hero-grid { gap: 40px; padding-top: 46px; }
-  .tow-hero h1 { font-size: clamp(2.65rem, 13vw, 4rem); }
+  .tow-hero-grid { gap: 28px; padding-top: 30px; padding-bottom: 54px; }
+  .tow-hero h1 { font-size: clamp(2.15rem, 10.5vw, 3.1rem); }
   .tow-hero-lead { font-size: .98rem; }
   .tow-hero-actions { flex-direction: column; }
   .tow-hero-actions .tow-button { width: 100%; }
@@ -207,5 +208,8 @@
   .tow-final-inner > div:last-child { width: 100%; }
   .tow-final-inner .tow-button { width: 100%; }
   .tow-footer-grid { flex-direction: column; align-items: flex-start; }
-  .tow-floating-whatsapp { right: 14px; bottom: 14px; left: 14px; justify-content: center; }
+  .tow-floating-whatsapp { right: 78px; bottom: 14px; left: 14px; justify-content: center; min-height: 54px; transition: transform .25s ease, opacity .25s ease; }
+  .tow-floating-call { position: fixed; right: 14px; bottom: 14px; z-index: 90; width: 54px; height: 54px; display: grid; place-items: center; color: #fff !important; background: var(--tow-navy); border-radius: 50%; box-shadow: 0 14px 35px rgba(0,0,0,.25); transition: transform .25s ease, opacity .25s ease; }
+  .tow-floating-call svg { width: 22px; height: 22px; }
+  .tow-floating-whatsapp.is-hidden, .tow-floating-call.is-hidden { opacity: 0; pointer-events: none; transform: translateY(90px); }
 }
