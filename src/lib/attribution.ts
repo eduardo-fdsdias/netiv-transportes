@@ -105,30 +105,30 @@ export const readTrafficAttribution = (): TrafficAttribution => {
 }
 
 const QUALIFY_DETAILS =
-  "\n\nPara agilizar o atendimento, me informe:\nLocal do veículo (rua, bairro, cidade):\nDestino:\nModelo e placa:\nO que aconteceu:"
+  " Envie essa mensagem com sua origem e informe seu destino para cotação."
 
 export const whatsAppSourceMessage = (attribution: TrafficAttribution): string => {
   const value = attribution.analyticsValue
 
   if (value.startsWith("google_ads")) {
-    return "Olá! Preciso de um guincho (vim pelo anúncio do Google)." + QUALIFY_DETAILS
+    return "Olá, vim do anúncio do Google." + QUALIFY_DETAILS
   }
 
   if (value === "instagram_ads" || value === "instagram_social") {
-    return "Olá! Preciso de um guincho (vim pelo Instagram)." + QUALIFY_DETAILS
+    return "Olá, vim do Instagram." + QUALIFY_DETAILS
   }
 
   if (value === "facebook_ads" || value === "facebook_social") {
-    return "Olá! Preciso de um guincho (vim pelo Facebook)." + QUALIFY_DETAILS
+    return "Olá, vim do Facebook." + QUALIFY_DETAILS
   }
 
   if (value === "paid_social" || value === "social_media") {
-    return "Olá! Preciso de um guincho (vim pelas redes sociais)." + QUALIFY_DETAILS
+    return "Olá, vim das redes sociais." + QUALIFY_DETAILS
   }
 
   if (value === "google_organic") {
-    return "Olá! Preciso de um guincho (vim pelo Google)." + QUALIFY_DETAILS
+    return "Olá, vim do Google." + QUALIFY_DETAILS
   }
 
-  return "Olá! Preciso de um guincho." + QUALIFY_DETAILS
+  return "Olá, vim do site." + QUALIFY_DETAILS
 }
