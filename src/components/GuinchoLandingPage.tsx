@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from 'react'
 import {
   BadgeCheck,
+  Bike,
   Banknote,
   CarFront,
   Check,
@@ -112,6 +113,19 @@ export function GuinchoLandingPage({ pathname = '/guincho-agora' }: GuinchoLandi
     () => `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(whatsAppSourceMessage(attribution))}`,
     [attribution],
   )
+
+  const [showSticky, setShowSticky] = useState(false)
+
+  useEffect(() => {
+    const target = document.querySelector('.tow-hero-actions')
+    if (!target || !('IntersectionObserver' in window)) {
+      setShowSticky(true)
+      return
+    }
+    const observer = new IntersectionObserver(([entry]) => setShowSticky(!entry.isIntersecting), { threshold: 0 })
+    observer.observe(target)
+    return () => observer.disconnect()
+  }, [])
 
   const trackContact = (channel: 'whatsapp' | 'phone', position: string) => {
     if (!window.gtag) return
@@ -270,7 +284,7 @@ export function GuinchoLandingPage({ pathname = '/guincho-agora' }: GuinchoLandi
 
             <div className="tow-service-grid">
               <article><CarFront aria-hidden="true" /><h3>Carros</h3><p>Pane, veículo sem funcionamento e transporte programado.</p></article>
-              <article><span className="tow-moto-icon" aria-hidden="true">M</span><h3>Motos</h3><p>Remoção e transporte com confirmação das condições do veículo.</p></article>
+              <article><Bike aria-hidden="true" /><h3>Motos</h3><p>Remoção e transporte com confirmação das condições do veículo.</p></article>
               <article><Truck aria-hidden="true" /><h3>Utilitários leves</h3><p>Atendimento sujeito às dimensões, peso e condição do veículo.</p></article>
             </div>
           </div>
@@ -301,7 +315,7 @@ export function GuinchoLandingPage({ pathname = '/guincho-agora' }: GuinchoLandi
             <div>
               <p className="tow-kicker">Regiões atendidas</p>
               <h2>São Bernardo do Campo e ABC Paulista</h2>
-              <p>Atendimento local em raio aproximado de 18 km, conforme disponibilidade. Para litoral e outras regiões, consulte o deslocamento.</p>
+              <p>Atendimento no ABC Paulista e região, conforme disponibilidade. Para litoral e outros destinos, consulte o deslocamento.</p>
             </div>
             <div>
               <ul>
@@ -373,8 +387,11 @@ export function GuinchoLandingPage({ pathname = '/guincho-agora' }: GuinchoLandi
         </div>
       </footer>
 
-      <a className="tow-floating-whatsapp" href={whatsappHref} target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento pelo WhatsApp" onClick={() => trackContact('whatsapp', 'floating')}>
+      <a className={`tow-floating-whatsapp${showSticky ? '' : ' is-hidden'}`} href={whatsappHref} target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento pelo WhatsApp" onClick={() => trackContact('whatsapp', 'floating')}>
         <MessageCircle aria-hidden="true" /><span>Chamar no WhatsApp</span>
+      </a>
+      <a className={`tow-floating-call${showSticky ? '' : ' is-hidden'}`} href={PHONE_TEL} aria-label="Ligar agora" onClick={() => trackContact('phone', 'floating')}>
+        <Phone aria-hidden="true" />
       </a>
     </div>
   )
