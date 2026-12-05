@@ -58,6 +58,7 @@
 .tow-eyebrow span { width: 34px; height: 3px; background: var(--tow-yellow); }
 .tow-hero h1 { max-width: 680px; margin: 0; font-size: clamp(2.85rem, 5vw, 5rem); line-height: .98; letter-spacing: -.055em; }
 .tow-hero h1 em { color: var(--tow-yellow); font-style: normal; }
+.tow-hero .tow-h1-sub { max-width: 680px; margin: 0; color: #fff; font-size: clamp(2.85rem, 5vw, 5rem); font-weight: 700; line-height: .98; letter-spacing: -.055em; }
 .tow-hero-lead { max-width: 620px; margin: 26px 0 22px; color: #d6e2e9; font-size: 1.08rem; line-height: 1.72; }
 .tow-check-list { display: grid; gap: 10px; margin: 0 0 30px; padding: 0; list-style: none; color: #eef5f8; font-weight: 700; }
 .tow-check-list li { display: flex; align-items: center; gap: 10px; }

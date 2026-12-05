@@ -76,11 +76,25 @@ const faqItems = [
     question: 'Quais regiões são atendidas?',
     answer: 'Atendemos São Bernardo do Campo e cidades do ABC Paulista. Rotas para outras regiões e litoral são avaliadas sob consulta.',
   },
+  {
+    question: 'Quanto custa um guincho em São Bernardo do Campo?',
+    answer: 'O valor depende do local de retirada, do destino, da distância e do tipo de veículo. Envie esses dados pelo WhatsApp e receba o orçamento antes do serviço.',
+  },
+  {
+    question: 'Quanto tempo o guincho demora para chegar?',
+    answer: 'Depende do trânsito, da distância e da disponibilidade no momento. Informamos a previsão de chegada no primeiro contato.',
+  },
+  {
+    question: 'Vocês fazem reboque de carro e moto?',
+    answer: 'Sim. Fazemos reboque em guincho plataforma para carros, motos e utilitários leves, em caso de pane mecânica, pane elétrica, colisão ou transporte programado para oficina.',
+  },
 ]
 
 type GuinchoLandingPageProps = {
   pathname?: string
 }
+
+const SITE = 'https://netivtransportes.com.br'
 
 const localRegionPages = regions.filter((item) => item.slug.startsWith('guincho-24h-') && item.city !== 'ABC Paulista')
 const coastRegionPages = regions.filter((item) => item.slug.startsWith('guincho-para-'))
@@ -94,11 +108,11 @@ export function GuinchoLandingPage({ pathname = '/guincho-agora' }: GuinchoLandi
   const isAbcPage = region?.slug === 'guincho-24h-abc-paulista' || region?.slug === 'guincho-perto-de-mim'
   const heroTitle = region
     ? isCoastRoute
-      ? `Guincho para ${region.city} e região`
+      ? `Guincho para ${region.city}`
       : isAbcPage
-        ? 'Guincho no ABC Paulista e região'
-        : `Guincho em ${region.city} e região`
-    : 'Guincho 24h em São Bernardo e região'
+        ? 'Guincho 24h no ABC Paulista'
+        : `Guincho 24h em ${region.city}`
+    : 'Guincho 24h em São Bernardo do Campo e ABC'
   const heroLead = region?.description || 'Atendimento para carros, motos e utilitários leves no ABC Paulista. Consulte agora a disponibilidade e o valor do seu trajeto.'
   const pageFaqItems = region
     ? [{ question: region.question, answer: region.answer }, ...faqItems]
@@ -143,14 +157,28 @@ export function GuinchoLandingPage({ pathname = '/guincho-agora' }: GuinchoLandi
     }
   }
 
+  const pageUrl = region ? `${SITE}/${region.slug}/` : `${SITE}/`
   const jsonLd = {
     '@context': 'https://schema.org',
     '@graph': [
       {
         '@type': 'AutomotiveBusiness',
+        '@id': `${SITE}/#empresa`,
         name: 'Netiv Transportes',
-        url: `https://netivtransportes.com.br${normalizedPath || '/'}`,
+        description: 'Guincho plataforma e reboque 24 horas para carros, motos e utilitários leves em São Bernardo do Campo e no ABC Paulista.',
+        url: `${SITE}/`,
+        image: new URL(atendimentoUtilitario, SITE).href,
+        logo: `${SITE}/favicon.svg`,
         telephone: '+55 11 95027-7401',
+        taxID: CNPJ,
+        sameAs: [INSTAGRAM_URL],
+        priceRange: '$$',
+        address: {
+          '@type': 'PostalAddress',
+          addressLocality: 'São Bernardo do Campo',
+          addressRegion: 'SP',
+          addressCountry: 'BR',
+        },
         areaServed: [
           'São Bernardo do Campo',
           'Santo André',
@@ -163,6 +191,24 @@ export function GuinchoLandingPage({ pathname = '/guincho-agora' }: GuinchoLandi
         openingHours: 'Mo-Su 00:00-23:59',
         paymentAccepted: 'Pix, cartão de crédito, cartão de débito',
       },
+      {
+        '@type': 'Service',
+        '@id': `${pageUrl}#servico`,
+        name: heroTitle,
+        serviceType: 'Guincho e reboque 24 horas',
+        url: pageUrl,
+        provider: { '@id': `${SITE}/#empresa` },
+        areaServed: region && !isAbcPage ? region.city : 'ABC Paulista',
+      },
+      ...(region
+        ? [{
+            '@type': 'BreadcrumbList',
+            itemListElement: [
+              { '@type': 'ListItem', position: 1, name: 'Início', item: `${SITE}/` },
+              { '@type': 'ListItem', position: 2, name: region.title, item: pageUrl },
+            ],
+          }]
+        : []),
       {
         '@type': 'FAQPage',
         mainEntity: pageFaqItems.map((item) => ({
@@ -218,7 +264,8 @@ export function GuinchoLandingPage({ pathname = '/guincho-agora' }: GuinchoLandi
           <div className="tow-shell tow-hero-grid">
             <div className="tow-hero-copy">
               <p className="tow-eyebrow"><span /> Atendimento 24 horas • Netiv Transportes</p>
-              <h1><em>{heroTitle}</em><br className="tow-h1-br" /><span className="tow-h1-sub">Fale direto com a Netiv.</span></h1>
+              <h1><em>{heroTitle}</em></h1>
+              <p className="tow-h1-sub">Fale direto com a Netiv.</p>
               <p className="tow-hero-lead">{heroLead}</p>
 
               <ul className="tow-check-list" aria-label="Diferenciais">
@@ -278,7 +325,7 @@ export function GuinchoLandingPage({ pathname = '/guincho-agora' }: GuinchoLandi
           <div className="tow-shell">
             <div className="tow-section-heading">
               <p className="tow-kicker">Atendimento sob medida</p>
-              <h2>Guincho para o veículo que você precisa transportar</h2>
+              <h2>Guincho plataforma e reboque para carros, motos e utilitários</h2>
               <p>Conte a situação pelo WhatsApp para confirmarmos compatibilidade, disponibilidade e orçamento.</p>
             </div>
 
@@ -314,12 +361,14 @@ export function GuinchoLandingPage({ pathname = '/guincho-agora' }: GuinchoLandi
           <div className="tow-shell tow-area-grid">
             <div>
               <p className="tow-kicker">Regiões atendidas</p>
-              <h2>São Bernardo do Campo e ABC Paulista</h2>
+              <h2>Guincho no ABC Paulista: cidades atendidas</h2>
               <p>Atendimento no ABC Paulista e região, conforme disponibilidade. Para litoral e outros destinos, consulte o deslocamento.</p>
             </div>
             <div>
               <ul>
                 {localRegionPages.map((item) => <li key={item.slug}><a href={`${BASE_PATH}${item.slug}/`}><MapPin aria-hidden="true" /> {item.city}</a></li>)}
+                <li><a href={`${BASE_PATH}guincho-24h-abc-paulista/`}><MapPin aria-hidden="true" /> Todo o ABC Paulista</a></li>
+                <li><a href={`${BASE_PATH}guincho-perto-de-mim/`}><MapPin aria-hidden="true" /> Guincho perto de mim</a></li>
                 <li><a href={whatsappHref} target="_blank" rel="noopener noreferrer" onClick={() => trackContact('whatsapp', 'other_region')}><MapPin aria-hidden="true" /> Outras regiões sob consulta</a></li>
               </ul>
               <div className="tow-route-links" aria-label="Rotas para o litoral">
@@ -348,7 +397,7 @@ export function GuinchoLandingPage({ pathname = '/guincho-agora' }: GuinchoLandi
           <div className="tow-shell tow-faq-grid">
             <div>
               <p className="tow-kicker">Dúvidas rápidas</p>
-              <h2>Antes de chamar o guincho</h2>
+              <h2>Perguntas sobre guincho e reboque 24h</h2>
               <p>Tenha em mãos o modelo do veículo, local de retirada, destino e condição atual. Isso agiliza a consulta.</p>
             </div>
             <div className="tow-accordions">
@@ -382,7 +431,7 @@ export function GuinchoLandingPage({ pathname = '/guincho-agora' }: GuinchoLandi
       <footer className="tow-footer">
         <div className="tow-shell tow-footer-grid">
           <div className="tow-brand tow-brand-footer"><span className="tow-brand-mark"><Truck aria-hidden="true" /></span><span><strong>NETIV</strong><small>TRANSPORTES</small></span></div>
-          <p>{region ? heroTitle : 'Guincho 24 horas em São Bernardo do Campo e região.'}</p>
+          <p>{region ? heroTitle : 'Guincho e reboque 24 horas em São Bernardo do Campo e ABC Paulista.'}</p>
           <div><a href={`${BASE_PATH}politica-de-privacidade/`}>Política de Privacidade</a><span>•</span><span>CNPJ {CNPJ}</span></div>
         </div>
       </footer>

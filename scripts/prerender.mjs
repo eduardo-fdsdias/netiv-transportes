@@ -17,7 +17,8 @@ pages.push(...regions.map(region => ({ path: `/${region.slug}`, output: resolve(
 
 for (const page of pages) {
   let html = template.replace('<div id="root"></div>', () => `<div id="root">${render(page.path)}</div>`)
-  const canonicalUrl = `${siteUrl}${page.path === '/' ? '/' : `${page.path}/`}`
+  // /guincho-agora repete a home (usada em anúncios): o canonical aponta para a home
+  const canonicalUrl = page.path === '/' || page.path === '/guincho-agora' ? `${siteUrl}/` : `${siteUrl}${page.path}/`
   html = html.replace(/<link rel="canonical" href="[^"]*"\s*\/>/, `<link rel="canonical" href="${canonicalUrl}" />`)
   html = html.replace(/<meta property="og:url" content="[^"]*"\s*\/>/, `<meta property="og:url" content="${canonicalUrl}" />`)
   if (page.title) html = html.replace(/<title>.*?<\/title>/, `<title>${page.title}</title>`)
@@ -28,9 +29,10 @@ for (const page of pages) {
   await writeFile(page.output, html)
 }
 
+const lastmod = new Date().toISOString().slice(0, 10)
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${pages.map(page => `  <url><loc>${siteUrl}${page.path === '/' ? '/' : `${page.path}/`}</loc></url>`).join('\n')}
+${pages.filter(page => page.path !== '/guincho-agora').map(page => `  <url><loc>${siteUrl}${page.path === '/' ? '/' : `${page.path}/`}</loc><lastmod>${lastmod}</lastmod></url>`).join('\n')}
 </urlset>\n`
 await writeFile(resolve(distDir, 'sitemap.xml'), sitemap)
 await writeFile(resolve(distDir, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${siteUrl}/sitemap.xml\n`)
