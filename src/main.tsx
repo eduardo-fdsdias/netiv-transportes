@@ -16,7 +16,7 @@ if (isPrivacyPage) {
 }
 
 if (!isPrivacyPage) {
-  document.title = currentRegion ? `${currentRegion.title} | Netiv Transportes` : 'Guincho 24h em São Bernardo e ABC | Netiv Transportes'
+  document.title = currentRegion ? `${currentRegion.title} | Netiv Transportes` : 'Guincho 24h em São Bernardo do Campo e ABC Paulista | Netiv'
   document.querySelector('meta[name="description"]')?.setAttribute('content', currentRegion?.description || 'Guincho 24 horas para carros, motos e utilitários leves em São Bernardo do Campo e ABC Paulista. Consulte a Netiv Transportes pelo WhatsApp.')
 }
 

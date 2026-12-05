@@ -112,7 +112,7 @@ export function GuinchoLandingPage({ pathname = '/guincho-agora' }: GuinchoLandi
       : isAbcPage
         ? 'Guincho 24h no ABC Paulista'
         : `Guincho 24h em ${region.city}`
-    : 'Guincho 24h em São Bernardo do Campo e ABC'
+    : 'Guincho 24h em São Bernardo do Campo e no ABC Paulista'
   const heroLead = region?.description || 'Atendimento para carros, motos e utilitários leves no ABC Paulista. Consulte agora a disponibilidade e o valor do seu trajeto.'
   const pageFaqItems = region
     ? [{ question: region.question, answer: region.answer }, ...faqItems]
