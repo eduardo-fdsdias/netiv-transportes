@@ -1,6 +1,6 @@
-# Netiv Transportes — Guincho 24h
+# Netiv Guinchos — Guincho 24h
 
-Site oficial da **Netiv Transportes**, serviço de guincho plataforma 24 horas para carros, motos, utilitários e veículos leves em São Bernardo do Campo, ABC Paulista e rotas para o litoral sob consulta.
+Site oficial da **Netiv Guinchos**, serviço de guincho plataforma 24 horas para carros, motos, utilitários e veículos leves em São Bernardo do Campo, ABC Paulista e rotas para o litoral sob consulta.
 
 **Site:** [netivtransportes.com.br](https://netivtransportes.com.br/)  
 **WhatsApp e telefone:** [+55 11 95027-7401](https://wa.me/5511950277401)  
@@ -83,4 +83,4 @@ Todo envio para a branch `main` inicia o fluxo de publicação configurado em `.
 
 ## Licença e uso
 
-Código e conteúdo desenvolvidos para uso da Netiv Transportes. Fotografias, identidade visual e textos comerciais não estão liberados para reutilização por terceiros.
+Código e conteúdo desenvolvidos para uso da Netiv Guinchos. Fotografias, identidade visual e textos comerciais não estão liberados para reutilização por terceiros.

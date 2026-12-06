@@ -41,7 +41,7 @@ export function SiteHeader({ whatsapp = WHATSAPP_ORCAMENTO }: { whatsapp?: strin
               href={INSTAGRAM_URL}
               target="_blank"
               rel="noopener noreferrer"
-              aria-label="Instagram da Netiv Transportes"
+              aria-label="Instagram da Netiv Guinchos"
             >
               <svg
                 width="17"
@@ -67,10 +67,10 @@ export function SiteHeader({ whatsapp = WHATSAPP_ORCAMENTO }: { whatsapp?: strin
         <a
           href="/"
           className="brand"
-          aria-label="Netiv Transportes - início"
+          aria-label="Netiv Guinchos - início"
         >
           <strong>NETIV</strong>
-          <span>Transportes</span>
+          <span>Guinchos</span>
         </a>
 
         <nav className="desktop-nav" aria-label="Menu principal">

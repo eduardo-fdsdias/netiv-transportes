@@ -62,7 +62,7 @@ function InstagramIcon() {
 const faqItems = [
   {
     question: 'O atendimento funciona 24 horas?',
-    answer: 'Sim. A Netiv Transportes recebe solicitações 24 horas por dia, todos os dias, conforme disponibilidade no momento do chamado.',
+    answer: 'Sim. A Netiv Guinchos recebe solicitações 24 horas por dia, todos os dias, conforme disponibilidade no momento do chamado.',
   },
   {
     question: 'Quais veículos o guincho transporta?',
@@ -164,7 +164,8 @@ export function GuinchoLandingPage({ pathname = '/guincho-agora' }: GuinchoLandi
       {
         '@type': 'AutomotiveBusiness',
         '@id': `${SITE}/#empresa`,
-        name: 'Netiv Transportes',
+        name: 'Netiv Guinchos',
+        alternateName: ['NETIV GUINCHOS', 'Netiv Transportes'],
         description: 'Guincho plataforma e reboque 24 horas para carros, motos e utilitários leves em São Bernardo do Campo e no ABC Paulista.',
         url: `${SITE}/`,
         image: new URL(atendimentoUtilitario, SITE).href,
@@ -237,9 +238,9 @@ export function GuinchoLandingPage({ pathname = '/guincho-agora' }: GuinchoLandi
 
       <header className="tow-header">
         <div className="tow-shell tow-header-inner">
-          <a className="tow-brand" href={BASE_PATH} aria-label="Netiv Transportes — página inicial">
+          <a className="tow-brand" href={BASE_PATH} aria-label="Netiv Guinchos — página inicial">
             <span className="tow-brand-mark"><Truck aria-hidden="true" /></span>
-            <span><strong>NETIV</strong><small>TRANSPORTES</small></span>
+            <span><strong>NETIV</strong><small>GUINCHOS</small></span>
           </a>
 
           <button className="tow-menu-button" type="button" aria-expanded={menuOpen} aria-controls="tow-navigation" onClick={() => setMenuOpen(!menuOpen)}>
@@ -263,7 +264,7 @@ export function GuinchoLandingPage({ pathname = '/guincho-agora' }: GuinchoLandi
         <section className="tow-hero">
           <div className="tow-shell tow-hero-grid">
             <div className="tow-hero-copy">
-              <p className="tow-eyebrow"><span /> Atendimento 24 horas • Netiv Transportes</p>
+              <p className="tow-eyebrow"><span /> Atendimento 24 horas • Netiv Guinchos</p>
               <h1><em>{heroTitle}</em></h1>
               <p className="tow-h1-sub">Fale direto com a Netiv.</p>
               <p className="tow-hero-lead">{heroLead}</p>
@@ -287,7 +288,7 @@ export function GuinchoLandingPage({ pathname = '/guincho-agora' }: GuinchoLandi
 
             <div className="tow-hero-visual">
               <div className="tow-photo-frame">
-                <img src={atendimentoUtilitario} alt="Guincho da Netiv Transportes realizando o transporte de um veículo utilitário" width="900" height="1160" fetchPriority="high" />
+                <img src={atendimentoUtilitario} alt="Guincho plataforma da Netiv realizando o transporte de um veículo utilitário" width="900" height="1160" fetchPriority="high" />
               </div>
               <div className="tow-proof-card">
                 <BadgeCheck aria-hidden="true" />
@@ -430,7 +431,7 @@ export function GuinchoLandingPage({ pathname = '/guincho-agora' }: GuinchoLandi
 
       <footer className="tow-footer">
         <div className="tow-shell tow-footer-grid">
-          <div className="tow-brand tow-brand-footer"><span className="tow-brand-mark"><Truck aria-hidden="true" /></span><span><strong>NETIV</strong><small>TRANSPORTES</small></span></div>
+          <div className="tow-brand tow-brand-footer"><span className="tow-brand-mark"><Truck aria-hidden="true" /></span><span><strong>NETIV</strong><small>GUINCHOS</small></span></div>
           <p>{region ? heroTitle : 'Guincho e reboque 24 horas em São Bernardo do Campo e ABC Paulista.'}</p>
           <div><a href={`${BASE_PATH}politica-de-privacidade/`}>Política de Privacidade</a><span>•</span><span>CNPJ {CNPJ}</span></div>
         </div>
