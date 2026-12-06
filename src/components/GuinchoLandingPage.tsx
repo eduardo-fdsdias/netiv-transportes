@@ -300,8 +300,16 @@ export function GuinchoLandingPage({ pathname = '/guincho-agora' }: GuinchoLandi
               </div>
               <p className="tow-help-text">{!isCoastRoute && '*Média de chegada dos nossos atendimentos. '}Informe veículo, retirada e destino.</p>
               <div className="tow-promise">
-                {!isCoastRoute && <span><Clock3 aria-hidden="true" /> Chegamos em você em até <strong>15 minutos*</strong></span>}
-                <a href={PHONE_TEL} onClick={() => trackContact('phone', 'promise')}><Zap aria-hidden="true" /> Ligue: orçamento <strong>instantâneo</strong></a>
+                {!isCoastRoute && (
+                  <div className="tow-promise-item">
+                    <Clock3 aria-hidden="true" />
+                    <span><strong>15 min*</strong><small>Chegamos em você</small></span>
+                  </div>
+                )}
+                <a className="tow-promise-item" href={PHONE_TEL} onClick={() => trackContact('phone', 'promise')}>
+                  <Zap aria-hidden="true" />
+                  <span><strong>Na hora</strong><small>Orçamento por telefone</small></span>
+                </a>
               </div>
             </div>
 
@@ -348,8 +356,8 @@ export function GuinchoLandingPage({ pathname = '/guincho-agora' }: GuinchoLandi
               </li>
               <li>
                 <span className="tow-step-number" aria-hidden="true">3</span>
-                <h3>{isCoastRoute ? 'Rota combinada com você' : 'Chegamos até você'}</h3>
-                <p>{isCoastRoute ? 'Data, horário e previsão de chegada são confirmados no atendimento.' : 'Em média, em até 15 minutos*, com guincho plataforma próprio.'}</p>
+                <h3>{isCoastRoute ? 'Rota combinada com você' : 'Chegamos até você*'}</h3>
+                <p>{isCoastRoute ? 'Data, horário e previsão de chegada são confirmados no atendimento.' : 'Com guincho plataforma próprio, direto no local do veículo.'}</p>
               </li>
             </ol>
             <div className="tow-steps-cta">
