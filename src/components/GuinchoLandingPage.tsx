@@ -5,12 +5,12 @@ import {
   Banknote,
   CarFront,
   Clock3,
-  CreditCard,
   MapPin,
   Menu,
   Phone,
   ShieldCheck,
   Truck,
+  Zap,
   X,
 } from 'lucide-react'
 import '../GuinchoLandingPage.css'
@@ -90,7 +90,7 @@ const faqItems = [
   },
   {
     question: 'Quanto tempo o guincho demora para chegar?',
-    answer: 'Depende do trânsito, da distância e da disponibilidade no momento. Informamos a previsão de chegada no primeiro contato.',
+    answer: 'Em média, chegamos em até 15 minutos. O tempo pode variar com trânsito, distância e disponibilidade no momento; informamos a previsão de chegada no primeiro contato.',
   },
   {
     question: 'Vocês fazem reboque de carro e moto?',
@@ -290,6 +290,11 @@ export function GuinchoLandingPage({ pathname = '/guincho-agora' }: GuinchoLandi
               <p className="tow-h1-sub">Fale direto com a Netiv.</p>
               <p className="tow-hero-lead">{heroLead}</p>
 
+              <div className="tow-promise">
+                {!isCoastRoute && <span><Clock3 aria-hidden="true" /> Chegamos em você em até <strong>15 minutos*</strong></span>}
+                <span><Zap aria-hidden="true" /> Orçamento <strong>instantâneo</strong></span>
+              </div>
+
               <div className="tow-hero-actions">
                 <a className="tow-cta tow-cta-whatsapp" href={whatsappHref} target="_blank" rel="noopener noreferrer" aria-label="Chamar no WhatsApp" onClick={() => trackContact('whatsapp', 'hero')}>
                   <WhatsAppIcon /> <span>WhatsApp</span>
@@ -298,7 +303,7 @@ export function GuinchoLandingPage({ pathname = '/guincho-agora' }: GuinchoLandi
                   <Phone aria-hidden="true" fill="currentColor" strokeWidth={0} /> <span>Ligar agora</span>
                 </a>
               </div>
-              <p className="tow-help-text">Informe veículo, retirada e destino para agilizar o orçamento.</p>
+              <p className="tow-help-text">{!isCoastRoute && '*Média de chegada dos nossos atendimentos. '}Informe veículo, retirada e destino.</p>
             </div>
 
             <div className="tow-hero-visual">
@@ -307,15 +312,6 @@ export function GuinchoLandingPage({ pathname = '/guincho-agora' }: GuinchoLandi
                 <span><strong>Atendimento real Netiv</strong><small>São Bernardo do Campo • ABC</small></span>
               </div>
             </div>
-          </div>
-        </section>
-
-        <section className="tow-trust-strip" aria-label="Informações rápidas">
-          <div className="tow-shell tow-trust-grid">
-            <div><Clock3 aria-hidden="true" /><span><strong>24 horas</strong><small>Todos os dias</small></span></div>
-            <div><MapPin aria-hidden="true" /><span><strong>Base em SBC</strong><small>Atendimento no ABC</small></span></div>
-            <div><CreditCard aria-hidden="true" /><span><strong>Cartões e Pix</strong><small>Crédito e débito</small></span></div>
-            <div><ShieldCheck aria-hidden="true" /><span><strong>Empresa ativa</strong><small>CNPJ verificável</small></span></div>
           </div>
         </section>
 
