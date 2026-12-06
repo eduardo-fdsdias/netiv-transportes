@@ -266,8 +266,8 @@ export function GuinchoLandingPage({ pathname = '/guincho-agora' }: GuinchoLandi
             <a href="#duvidas" onClick={() => setMenuOpen(false)}>Dúvidas</a>
           </nav>
 
-          <a className="tow-button tow-button-header" href={whatsappHref} target="_blank" rel="noopener noreferrer" onClick={() => trackContact('whatsapp', 'header')}>
-            <WhatsAppIcon /> Pedir orçamento
+          <a className="tow-button tow-button-header" href={PHONE_TEL} onClick={() => trackContact('phone', 'header')}>
+            <Phone aria-hidden="true" /> Ligar {PHONE_DISPLAY.replace('+55 ', '')}
           </a>
         </div>
       </header>
@@ -292,15 +292,15 @@ export function GuinchoLandingPage({ pathname = '/guincho-agora' }: GuinchoLandi
 
               <div className="tow-promise">
                 {!isCoastRoute && <span><Clock3 aria-hidden="true" /> Chegamos em você em até <strong>15 minutos*</strong></span>}
-                <span><Zap aria-hidden="true" /> Orçamento <strong>instantâneo</strong></span>
+                <a href={PHONE_TEL} onClick={() => trackContact('phone', 'promise')}><Zap aria-hidden="true" /> Ligue: orçamento <strong>instantâneo</strong></a>
               </div>
 
               <div className="tow-hero-actions">
-                <a className="tow-cta tow-cta-whatsapp" href={whatsappHref} target="_blank" rel="noopener noreferrer" aria-label="Chamar no WhatsApp" onClick={() => trackContact('whatsapp', 'hero')}>
-                  <WhatsAppIcon /> <span>WhatsApp</span>
-                </a>
                 <a className="tow-cta tow-cta-call" href={PHONE_TEL} onClick={() => trackContact('phone', 'hero')}>
                   <Phone aria-hidden="true" fill="currentColor" strokeWidth={0} /> <span>Ligar agora</span>
+                </a>
+                <a className="tow-cta tow-cta-whatsapp" href={whatsappHref} target="_blank" rel="noopener noreferrer" aria-label="Chamar no WhatsApp" onClick={() => trackContact('whatsapp', 'hero')}>
+                  <WhatsAppIcon /> <span>WhatsApp</span>
                 </a>
               </div>
               <p className="tow-help-text">{!isCoastRoute && '*Média de chegada dos nossos atendimentos. '}Informe veículo, retirada e destino.</p>
@@ -449,7 +449,7 @@ export function GuinchoLandingPage({ pathname = '/guincho-agora' }: GuinchoLandi
         <WhatsAppIcon /><span>Chamar no WhatsApp</span>
       </a>
       <a className={`tow-floating-call${showSticky ? '' : ' is-hidden'}`} href={PHONE_TEL} aria-label="Ligar agora" onClick={() => trackContact('phone', 'floating')}>
-        <Phone aria-hidden="true" />
+        <Phone aria-hidden="true" fill="currentColor" strokeWidth={0} /><span>Ligar agora</span>
       </a>
     </div>
   )

@@ -43,7 +43,7 @@
 .tow-button { min-height: 50px; display: inline-flex; align-items: center; justify-content: center; gap: 9px; border-radius: 7px; padding: 0 22px; font-size: .84rem; font-weight: 900; text-transform: uppercase; letter-spacing: .02em; transition: transform .2s ease, box-shadow .2s ease, background .2s ease; }
 .tow-button:hover { transform: translateY(-2px); }
 .tow-button svg { width: 19px; height: 19px; }
-.tow-button-header { background: var(--tow-green); color: #fff !important; min-height: 46px; }
+.tow-button-header { background: #1284dc; color: #fff !important; min-height: 46px; }
 .tow-button-primary { background: var(--tow-yellow); color: var(--tow-navy) !important; box-shadow: 0 14px 30px rgba(255,196,0,.22); }
 .tow-button-primary:hover { background: #ffd025; box-shadow: 0 18px 36px rgba(255,196,0,.32); }
 .tow-button-secondary { color: #fff !important; border: 1px solid rgba(255,255,255,.3); background: rgba(255,255,255,.08); }
@@ -74,10 +74,15 @@
 .tow-cta:hover { transform: translateY(-2px); filter: brightness(1.06); }
 .tow-cta:active { transform: translateY(2px); }
 .tow-cta-whatsapp { background: linear-gradient(180deg, #45d364 0%, #25b247 100%); border-color: #1e9a3c; box-shadow: 0 4px 0 #17802f, 0 14px 26px rgba(0,0,0,.28); }
-.tow-cta-call { background: linear-gradient(180deg, #2aa8f5 0%, #1284dc 100%); border-color: #0f72c0; box-shadow: 0 4px 0 #0b5f9f, 0 14px 26px rgba(0,0,0,.28); }
+.tow-cta-call { position: relative; background: linear-gradient(180deg, #2aa8f5 0%, #1284dc 100%); border-color: #0f72c0; box-shadow: 0 4px 0 #0b5f9f, 0 14px 26px rgba(0,0,0,.28); }
+.tow-cta-call::after { content: ""; position: absolute; inset: -2px; border-radius: inherit; border: 2px solid #2aa8f5; animation: tow-call-pulse 1.8s ease-out infinite; pointer-events: none; }
+.tow-cta-call svg { animation: tow-ring 2.4s ease-in-out infinite; }
+@keyframes tow-call-pulse { 0% { opacity: .9; transform: scale(1); } 100% { opacity: 0; transform: scale(1.18); } }
+@keyframes tow-ring { 0%, 70%, 100% { transform: rotate(0); } 74% { transform: rotate(-14deg); } 78% { transform: rotate(12deg); } 82% { transform: rotate(-10deg); } 86% { transform: rotate(8deg); } 90% { transform: rotate(0); } }
+@media (prefers-reduced-motion: reduce) { .tow-cta-call::after, .tow-cta-call svg { animation: none; } }
 .tow-help-text { margin: 13px 0 0; color: #c3d1da; font-size: .78rem; }
 .tow-promise { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 16px; }
-.tow-promise span { display: inline-flex; align-items: center; gap: 7px; padding: 8px 13px; color: #fff; background: rgba(5,23,37,.62); border: 1px solid rgba(255,196,0,.55); border-radius: 999px; font-size: .9rem; font-weight: 600; backdrop-filter: blur(4px); }
+.tow-promise span, .tow-promise a { display: inline-flex; align-items: center; gap: 7px; padding: 8px 13px; color: #fff; background: rgba(5,23,37,.62); border: 1px solid rgba(255,196,0,.55); border-radius: 999px; font-size: .9rem; font-weight: 600; backdrop-filter: blur(4px); }
 .tow-promise strong { color: var(--tow-yellow); font-weight: 900; }
 .tow-promise svg { width: 17px; height: 17px; color: var(--tow-yellow); flex: none; }
 .tow-hero-visual { position: relative; align-self: stretch; display: flex; align-items: flex-end; justify-content: flex-end; }
@@ -211,7 +216,7 @@
   .tow-hero-copy > .tow-promise { order: 4; }
   .tow-hero-copy > .tow-hero-actions { order: 5; }
   .tow-hero-copy > .tow-help-text { order: 6; margin-bottom: 8px; }
-  .tow-promise span { font-size: .82rem; padding: 7px 11px; }
+  .tow-promise span, .tow-promise a { font-size: .82rem; padding: 7px 11px; }
   .tow-h1-br, .tow-h1-sub { display: none; }
   .tow-hero-actions { grid-template-columns: repeat(2, minmax(0, 150px)); gap: 10px; }
   .tow-cta { min-height: 68px; font-size: .84rem; }
@@ -233,8 +238,9 @@
   .tow-final-inner > div:last-child { width: 100%; }
   .tow-final-inner .tow-button { width: 100%; }
   .tow-footer-grid { flex-direction: column; align-items: flex-start; }
-  .tow-floating-whatsapp { right: 78px; bottom: 18px; left: 14px; justify-content: center; min-height: 54px; transition: transform .25s ease, opacity .25s ease; }
-  .tow-floating-call { position: fixed; right: 14px; bottom: 18px; z-index: 90; width: 54px; height: 54px; display: grid; place-items: center; color: #fff !important; background: #1284dc; border-radius: 50%; box-shadow: 0 14px 35px rgba(0,0,0,.25); transition: transform .25s ease, opacity .25s ease; }
+  .tow-floating-whatsapp { right: 14px; left: auto; bottom: 18px; width: 54px; min-height: 54px; padding: 0; justify-content: center; transition: transform .25s ease, opacity .25s ease; }
+  .tow-floating-whatsapp span { display: none; }
+  .tow-floating-call { position: fixed; left: 14px; right: 78px; bottom: 18px; z-index: 90; min-height: 54px; display: flex; align-items: center; justify-content: center; gap: 10px; color: #fff !important; background: linear-gradient(180deg, #2aa8f5 0%, #1284dc 100%); border-radius: 999px; box-shadow: 0 14px 35px rgba(0,0,0,.25); font-weight: 900; font-size: 1rem; text-transform: uppercase; transition: transform .25s ease, opacity .25s ease; }
   .tow-floating-call svg { width: 22px; height: 22px; }
   .tow-floating-whatsapp.is-hidden, .tow-floating-call.is-hidden { opacity: 0; pointer-events: none; transform: translateY(90px); }
 }
