@@ -120,7 +120,7 @@ export function GuinchoLandingPage({ pathname = '/guincho-agora' }: GuinchoLandi
       : isAbcPage
         ? 'Guincho 24h no ABC Paulista'
         : `Guincho 24h em ${region.city}`
-    : 'Guincho 24h em São Bernardo do Campo e no ABC Paulista'
+    : 'Guincho 24h em São Bernardo do Campo, no ABC Paulista e na Grande São Paulo'
   // Destaque em "Guincho 24h" (ou "Guincho" nas rotas do litoral); o local vem menor na linha de baixo
   const heroSplit = heroTitle.match(/^(Guincho(?: 24h)?) (.+)$/)
   const heroHighlight = heroSplit ? heroSplit[1] : heroTitle
