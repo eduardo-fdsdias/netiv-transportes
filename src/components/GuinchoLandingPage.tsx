@@ -329,6 +329,38 @@ export function GuinchoLandingPage({ pathname = '/guincho-agora' }: GuinchoLandi
           </section>
         )}
 
+        <section id="como-funciona" className="tow-section tow-steps" aria-labelledby="como-funciona-titulo">
+          <div className="tow-shell">
+            <div className="tow-section-heading">
+              <p className="tow-kicker">Como funciona</p>
+              <h2 id="como-funciona-titulo">Do chamado à entrega, sem complicação</h2>
+            </div>
+            <ol className="tow-steps-list">
+              <li>
+                <span className="tow-step-number" aria-hidden="true">1</span>
+                <h3>Ligue ou chame no WhatsApp</h3>
+                <p>Atendimento 24 horas, todos os dias, direto com a equipe da Netiv.</p>
+              </li>
+              <li>
+                <span className="tow-step-number" aria-hidden="true">2</span>
+                <h3>Receba o orçamento na hora</h3>
+                <p>Informe onde o veículo está, o destino e o modelo. O valor é combinado antes do serviço.</p>
+              </li>
+              <li>
+                <span className="tow-step-number" aria-hidden="true">3</span>
+                <h3>{isCoastRoute ? 'Rota combinada com você' : 'Chegamos até você'}</h3>
+                <p>{isCoastRoute ? 'Data, horário e previsão de chegada são confirmados no atendimento.' : 'Em média, em até 15 minutos*, com guincho plataforma próprio.'}</p>
+              </li>
+            </ol>
+            <div className="tow-steps-cta">
+              <a className="tow-cta tow-cta-call tow-cta-inline" href={PHONE_TEL} onClick={() => trackContact('phone', 'steps')}>
+                <Phone aria-hidden="true" fill="currentColor" strokeWidth={0} /> <span>Ligar agora · {PHONE_DISPLAY.replace('+55 ', '')}</span>
+              </a>
+              {!isCoastRoute && <small>*Média de chegada dos nossos atendimentos.</small>}
+            </div>
+          </div>
+        </section>
+
         <section id="servicos" className="tow-section tow-services">
           <div className="tow-shell">
             <div className="tow-section-heading">
