@@ -291,11 +291,11 @@ export function GuinchoLandingPage({ pathname = '/guincho-agora' }: GuinchoLandi
               <p className="tow-hero-lead">{heroLead}</p>
 
               <div className="tow-hero-actions">
-                <a className="tow-button tow-button-lg tow-button-primary" href={PHONE_TEL} onClick={() => trackContact('phone', 'hero')}>
-                  <Phone aria-hidden="true" /> Ligar agora
+                <a className="tow-cta tow-cta-whatsapp" href={whatsappHref} target="_blank" rel="noopener noreferrer" aria-label="Chamar no WhatsApp" onClick={() => trackContact('whatsapp', 'hero')}>
+                  <WhatsAppIcon /> <span>WhatsApp</span>
                 </a>
-                <a className="tow-button tow-button-lg tow-button-secondary" href={whatsappHref} target="_blank" rel="noopener noreferrer" onClick={() => trackContact('whatsapp', 'hero')}>
-                  <WhatsAppIcon className="tow-wa-green" /> Chamar no WhatsApp
+                <a className="tow-cta tow-cta-call" href={PHONE_TEL} onClick={() => trackContact('phone', 'hero')}>
+                  <Phone aria-hidden="true" fill="currentColor" strokeWidth={0} /> <span>Ligar agora</span>
                 </a>
               </div>
               <p className="tow-help-text">Informe veículo, retirada e destino para agilizar o orçamento.</p>
