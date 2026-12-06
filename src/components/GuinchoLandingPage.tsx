@@ -114,6 +114,10 @@ export function GuinchoLandingPage({ pathname = '/guincho-agora' }: GuinchoLandi
         ? 'Guincho 24h no ABC Paulista'
         : `Guincho 24h em ${region.city}`
     : 'Guincho 24h em São Bernardo do Campo e no ABC Paulista'
+  // Destaque em "Guincho 24h" (ou "Guincho" nas rotas do litoral); o local vem menor na linha de baixo
+  const heroSplit = heroTitle.match(/^(Guincho(?: 24h)?) (.+)$/)
+  const heroHighlight = heroSplit ? heroSplit[1] : heroTitle
+  const heroPlace = heroSplit ? heroSplit[2] : ''
   const heroLead = region?.description || 'Atendimento para carros, motos e utilitários leves no ABC Paulista. Consulte agora a disponibilidade e o valor do seu trajeto.'
   const pageFaqItems = region
     ? [{ question: region.question, answer: region.answer }, ...faqItems]
@@ -276,7 +280,7 @@ export function GuinchoLandingPage({ pathname = '/guincho-agora' }: GuinchoLandi
           <div className="tow-shell tow-hero-grid">
             <div className="tow-hero-copy">
               <p className="tow-eyebrow"><span /> Atendimento 24 horas • Netiv Guinchos</p>
-              <h1><em>{heroTitle}</em></h1>
+              <h1><em>{heroHighlight}</em>{heroPlace && <> <span className="tow-h1-place">{heroPlace}</span></>}</h1>
               <p className="tow-h1-sub">Fale direto com a Netiv.</p>
               <p className="tow-hero-lead">{heroLead}</p>
 
