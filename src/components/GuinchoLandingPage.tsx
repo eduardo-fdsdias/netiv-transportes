@@ -125,7 +125,7 @@ export function GuinchoLandingPage({ pathname = '/guincho-agora' }: GuinchoLandi
   const heroSplit = heroTitle.match(/^(Guincho(?: 24h)?) (.+)$/)
   const heroHighlight = heroSplit ? heroSplit[1] : heroTitle
   const heroPlace = heroSplit ? heroSplit[2] : ''
-  const heroLead = region?.description || 'Atendimento para carros, motos e utilitários leves no ABC Paulista. Consulte agora a disponibilidade e o valor do seu trajeto.'
+  const heroLead = region?.description || 'Consulte agora atendimento nas rodovias Anchieta e Imigrantes.'
   const pageFaqItems = region
     ? [{ question: region.question, answer: region.answer }, ...faqItems]
     : faqItems
