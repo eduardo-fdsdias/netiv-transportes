@@ -298,7 +298,6 @@ export function GuinchoLandingPage({ pathname = '/guincho-agora' }: GuinchoLandi
                   <WhatsAppIcon /> <span>WhatsApp</span>
                 </a>
               </div>
-              <p className="tow-help-text">{!isCoastRoute && '*Média de chegada dos nossos atendimentos. '}Informe veículo, retirada e destino.</p>
               <div className="tow-promise">
                 {!isCoastRoute && (
                   <div className="tow-promise-item">
@@ -311,6 +310,7 @@ export function GuinchoLandingPage({ pathname = '/guincho-agora' }: GuinchoLandi
                   <span><strong>Na hora</strong><small>Orçamento por telefone</small></span>
                 </a>
               </div>
+              <p className="tow-help-text">{!isCoastRoute && '*Média de chegada dos nossos atendimentos. '}Informe veículo, retirada e destino.</p>
             </div>
 
             <div className="tow-hero-visual">
@@ -374,7 +374,7 @@ export function GuinchoLandingPage({ pathname = '/guincho-agora' }: GuinchoLandi
             <div className="tow-section-heading">
               <p className="tow-kicker">Atendimento sob medida</p>
               <h2>Guincho plataforma e reboque para carros, motos e utilitários</h2>
-              <p>Conte a situação pelo WhatsApp para confirmarmos compatibilidade, disponibilidade e orçamento.</p>
+              <p>Ligue ou chame no WhatsApp: confirmamos o atendimento e passamos o orçamento na hora.</p>
             </div>
 
             <div className="tow-service-grid">
