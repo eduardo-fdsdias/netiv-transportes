@@ -261,7 +261,7 @@ a.tow-promise-item:hover { background: rgba(255,255,255,.06); }
   .tow-hero-copy > .tow-help-text { order: 6; margin-bottom: 8px; }
   .tow-promise { display: flex; }
   .tow-promise-item { flex: 1; padding: 11px 14px; gap: 10px; }
-  .tow-promise-item strong { font-size: 1.1rem; }
+  .tow-promise-item strong { font-size: 1.02rem; white-space: nowrap; }
   .tow-promise-item small { font-size: .7rem; }
   .tow-h1-br, .tow-h1-sub { display: none; }
   .tow-hero-actions { grid-template-columns: repeat(2, minmax(0, 150px)); gap: 10px; }

@@ -302,7 +302,7 @@ export function GuinchoLandingPage({ pathname = '/guincho-agora' }: GuinchoLandi
                 {!isCoastRoute && (
                   <div className="tow-promise-item">
                     <Clock3 aria-hidden="true" />
-                    <span><strong>15 min*</strong><small>Chegamos em você</small></span>
+                    <span><strong>Em até 15 min*</strong><small>Chegamos em você</small></span>
                   </div>
                 )}
                 <a className="tow-promise-item" href={PHONE_TEL} onClick={() => trackContact('phone', 'promise')}>
