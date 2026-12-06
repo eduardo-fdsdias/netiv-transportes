@@ -279,7 +279,6 @@ export function GuinchoLandingPage({ pathname = '/guincho-agora' }: GuinchoLandi
           />
           <div className="tow-shell tow-hero-grid">
             <div className="tow-hero-copy">
-              <p className="tow-eyebrow"><span /> Atendimento 24 horas • Netiv Guinchos</p>
               <h1><em>{heroHighlight}</em>{heroPlace && <> <span className="tow-h1-place">{heroPlace}</span></>}</h1>
               <p className="tow-h1-sub">Fale direto com a Netiv.</p>
               <p className="tow-hero-lead">{heroLead}</p>
