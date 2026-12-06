@@ -4,7 +4,6 @@ import {
   Bike,
   Banknote,
   CarFront,
-  Check,
   Clock3,
   CreditCard,
   MapPin,
@@ -22,6 +21,8 @@ import fotoDuster from '../assets/renault-duster.webp'
 import fotoChuva from '../assets/journey-chuva.webp'
 import fotoNoite from '../assets/noite-gol-moto.webp'
 import atendimentoUtilitario from '../assets/atendimento-utilitario.webp'
+import heroFoto from '../assets/hero-porsche-plataforma.webp'
+import heroFotoMobile from '../assets/hero-porsche-plataforma-mobile.webp'
 import regions from '../data/regions.json'
 import {
   BASE_PATH,
@@ -262,6 +263,16 @@ export function GuinchoLandingPage({ pathname = '/guincho-agora' }: GuinchoLandi
 
       <main id="conteudo">
         <section className="tow-hero">
+          <img
+            className="tow-hero-bg"
+            src={heroFoto}
+            srcSet={`${heroFotoMobile} 900w, ${heroFoto} 1600w`}
+            sizes="100vw"
+            alt="Guincho plataforma da Netiv transportando um Porsche Cayenne branco"
+            width="1600"
+            height="900"
+            fetchPriority="high"
+          />
           <div className="tow-shell tow-hero-grid">
             <div className="tow-hero-copy">
               <p className="tow-eyebrow"><span /> Atendimento 24 horas • Netiv Guinchos</p>
@@ -269,27 +280,18 @@ export function GuinchoLandingPage({ pathname = '/guincho-agora' }: GuinchoLandi
               <p className="tow-h1-sub">Fale direto com a Netiv.</p>
               <p className="tow-hero-lead">{heroLead}</p>
 
-              <ul className="tow-check-list" aria-label="Diferenciais">
-                <li><Check aria-hidden="true" /> Atendimento 24 horas</li>
-                <li><Check aria-hidden="true" /> Guincho próprio</li>
-                <li><Check aria-hidden="true" /> Contato direto pelo WhatsApp</li>
-              </ul>
-
               <div className="tow-hero-actions">
-                <a className="tow-button tow-button-primary" href={whatsappHref} target="_blank" rel="noopener noreferrer" onClick={() => trackContact('whatsapp', 'hero')}>
-                  <MessageCircle aria-hidden="true" /> Chamar no WhatsApp
-                </a>
-                <a className="tow-button tow-button-secondary" href={PHONE_TEL} onClick={() => trackContact('phone', 'hero')}>
+                <a className="tow-button tow-button-lg tow-button-primary" href={PHONE_TEL} onClick={() => trackContact('phone', 'hero')}>
                   <Phone aria-hidden="true" /> Ligar agora
+                </a>
+                <a className="tow-button tow-button-lg tow-button-secondary" href={whatsappHref} target="_blank" rel="noopener noreferrer" onClick={() => trackContact('whatsapp', 'hero')}>
+                  <MessageCircle aria-hidden="true" /> Chamar no WhatsApp
                 </a>
               </div>
               <p className="tow-help-text">Informe veículo, retirada e destino para agilizar o orçamento.</p>
             </div>
 
             <div className="tow-hero-visual">
-              <div className="tow-photo-frame">
-                <img src={atendimentoUtilitario} alt="Guincho plataforma da Netiv realizando o transporte de um veículo utilitário" width="900" height="1160" fetchPriority="high" />
-              </div>
               <div className="tow-proof-card">
                 <BadgeCheck aria-hidden="true" />
                 <span><strong>Atendimento real Netiv</strong><small>São Bernardo do Campo • ABC</small></span>
