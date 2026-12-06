@@ -290,11 +290,6 @@ export function GuinchoLandingPage({ pathname = '/guincho-agora' }: GuinchoLandi
               <p className="tow-h1-sub">Fale direto com a Netiv.</p>
               <p className="tow-hero-lead">{heroLead}</p>
 
-              <div className="tow-promise">
-                {!isCoastRoute && <span><Clock3 aria-hidden="true" /> Chegamos em você em até <strong>15 minutos*</strong></span>}
-                <a href={PHONE_TEL} onClick={() => trackContact('phone', 'promise')}><Zap aria-hidden="true" /> Ligue: orçamento <strong>instantâneo</strong></a>
-              </div>
-
               <div className="tow-hero-actions">
                 <a className="tow-cta tow-cta-call" href={PHONE_TEL} onClick={() => trackContact('phone', 'hero')}>
                   <Phone aria-hidden="true" fill="currentColor" strokeWidth={0} /> <span>Ligar agora</span>
@@ -304,6 +299,10 @@ export function GuinchoLandingPage({ pathname = '/guincho-agora' }: GuinchoLandi
                 </a>
               </div>
               <p className="tow-help-text">{!isCoastRoute && '*Média de chegada dos nossos atendimentos. '}Informe veículo, retirada e destino.</p>
+              <div className="tow-promise">
+                {!isCoastRoute && <span><Clock3 aria-hidden="true" /> Chegamos em você em até <strong>15 minutos*</strong></span>}
+                <a href={PHONE_TEL} onClick={() => trackContact('phone', 'promise')}><Zap aria-hidden="true" /> Ligue: orçamento <strong>instantâneo</strong></a>
+              </div>
             </div>
 
             <div className="tow-hero-visual">
@@ -425,13 +424,15 @@ export function GuinchoLandingPage({ pathname = '/guincho-agora' }: GuinchoLandi
             <div>
               <p className="tow-kicker">Precisa de atendimento?</p>
               <h2>Consulte agora seu guincho.</h2>
-              <p>Envie a localização, o destino e o modelo do veículo pelo WhatsApp.</p>
+              <p>Ligue e receba o orçamento na hora. Atendimento 24 horas.</p>
             </div>
-            <div>
-              <a className="tow-button tow-button-primary" href={whatsappHref} target="_blank" rel="noopener noreferrer" onClick={() => trackContact('whatsapp', 'final')}>
-                <WhatsAppIcon /> Solicitar orçamento
+            <div className="tow-final-actions">
+              <a className="tow-cta tow-cta-call" href={PHONE_TEL} onClick={() => trackContact('phone', 'final')}>
+                <Phone aria-hidden="true" fill="currentColor" strokeWidth={0} /> <span>Ligar agora</span>
               </a>
-              <small>Resposta conforme disponibilidade</small>
+              <a className="tow-cta tow-cta-whatsapp" href={whatsappHref} target="_blank" rel="noopener noreferrer" aria-label="Chamar no WhatsApp" onClick={() => trackContact('whatsapp', 'final')}>
+                <WhatsAppIcon /> <span>WhatsApp</span>
+              </a>
             </div>
           </div>
         </section>
