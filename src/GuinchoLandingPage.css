@@ -51,6 +51,7 @@
 .tow-hero .tow-button-secondary { background: rgba(5,23,37,.55); border-color: rgba(255,255,255,.45); backdrop-filter: blur(4px); }
 .tow-button-lg { min-height: 64px; padding: 0 32px; font-size: 1.02rem; border-radius: 9px; }
 .tow-button-lg svg { width: 23px; height: 23px; }
+.tow-button svg.tow-wa-green { color: #25d366; width: 26px; height: 26px; }
 
 .tow-hero { position: relative; overflow: hidden; color: #fff; background: #051725; }
 .tow-hero-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 62% 50%; z-index: 0; }

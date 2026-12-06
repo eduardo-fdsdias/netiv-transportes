@@ -8,7 +8,6 @@ import {
   CreditCard,
   MapPin,
   Menu,
-  MessageCircle,
   Phone,
   ShieldCheck,
   Truck,
@@ -48,6 +47,14 @@ declare global {
 const DEFAULT_ATTRIBUTION: TrafficAttribution = {
   reference: 'SITE',
   analyticsValue: 'site_or_other',
+}
+
+function WhatsAppIcon({ className }: { className?: string }) {
+  return (
+    <svg className={className} viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M20.5 3.5A11.8 11.8 0 0 0 12.1 0C5.6 0 .3 5.3.3 11.8c0 2.1.6 4.1 1.6 5.9L0 24l6.5-1.7a11.8 11.8 0 0 0 5.6 1.4h.1C18.7 23.7 24 18.4 24 11.9c0-3.2-1.2-6.2-3.5-8.4ZM12.1 21.7c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.9 1 1-3.8-.2-.4a9.8 9.8 0 1 1 8.5 4.8Zm5.4-7.4c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-1.8-.9-3-1.6-4.2-3.7-.3-.5.3-.5.9-1.6.1-.2.1-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 3 0 1.8 1.3 3.5 1.5 3.7.2.3 2.6 4 6.3 5.6 2.3 1 3.2 1.1 4.4.9.7-.1 1.8-.7 2.1-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4Z" />
+    </svg>
+  )
 }
 
 function InstagramIcon() {
@@ -260,7 +267,7 @@ export function GuinchoLandingPage({ pathname = '/guincho-agora' }: GuinchoLandi
           </nav>
 
           <a className="tow-button tow-button-header" href={whatsappHref} target="_blank" rel="noopener noreferrer" onClick={() => trackContact('whatsapp', 'header')}>
-            <MessageCircle aria-hidden="true" /> Pedir orçamento
+            <WhatsAppIcon /> Pedir orçamento
           </a>
         </div>
       </header>
@@ -288,7 +295,7 @@ export function GuinchoLandingPage({ pathname = '/guincho-agora' }: GuinchoLandi
                   <Phone aria-hidden="true" /> Ligar agora
                 </a>
                 <a className="tow-button tow-button-lg tow-button-secondary" href={whatsappHref} target="_blank" rel="noopener noreferrer" onClick={() => trackContact('whatsapp', 'hero')}>
-                  <MessageCircle aria-hidden="true" /> Chamar no WhatsApp
+                  <WhatsAppIcon className="tow-wa-green" /> Chamar no WhatsApp
                 </a>
               </div>
               <p className="tow-help-text">Informe veículo, retirada e destino para agilizar o orçamento.</p>
@@ -426,7 +433,7 @@ export function GuinchoLandingPage({ pathname = '/guincho-agora' }: GuinchoLandi
             </div>
             <div>
               <a className="tow-button tow-button-primary" href={whatsappHref} target="_blank" rel="noopener noreferrer" onClick={() => trackContact('whatsapp', 'final')}>
-                <MessageCircle aria-hidden="true" /> Solicitar orçamento
+                <WhatsAppIcon /> Solicitar orçamento
               </a>
               <small>Resposta conforme disponibilidade</small>
             </div>
@@ -443,7 +450,7 @@ export function GuinchoLandingPage({ pathname = '/guincho-agora' }: GuinchoLandi
       </footer>
 
       <a className={`tow-floating-whatsapp${showSticky ? '' : ' is-hidden'}`} href={whatsappHref} target="_blank" rel="noopener noreferrer" aria-label="Solicitar orçamento pelo WhatsApp" onClick={() => trackContact('whatsapp', 'floating')}>
-        <MessageCircle aria-hidden="true" /><span>Chamar no WhatsApp</span>
+        <WhatsAppIcon /><span>Chamar no WhatsApp</span>
       </a>
       <a className={`tow-floating-call${showSticky ? '' : ' is-hidden'}`} href={PHONE_TEL} aria-label="Ligar agora" onClick={() => trackContact('phone', 'floating')}>
         <Phone aria-hidden="true" />
