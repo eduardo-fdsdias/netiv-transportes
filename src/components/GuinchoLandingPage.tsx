@@ -130,8 +130,13 @@ export function GuinchoLandingPage({ pathname = '/guincho-agora' }: GuinchoLandi
   const heroHighlight = heroSplit ? heroSplit[1] : heroTitle
   const heroPlace = heroSplit ? heroSplit[2] : ''
   const heroLead = region?.description || 'Atendimento: rodovias Anchieta e Imigrantes.'
+  // Nas rotas do litoral a base fica em São Bernardo: não repetimos a média de 15 min do ABC
+  const coastArrivalAnswer = 'Depende da distância até a nossa base em São Bernardo do Campo, do trânsito nas rodovias e da disponibilidade no momento. Informamos a previsão possível no primeiro contato, antes de qualquer saída.'
+  const baseFaqItems = isCoastRoute
+    ? faqItems.map((item) => item.question === 'Quanto tempo o guincho demora para chegar?' ? { ...item, answer: coastArrivalAnswer } : item)
+    : faqItems
   const pageFaqItems = region
-    ? [{ question: region.question, answer: region.answer }, ...faqItems]
+    ? [{ question: region.question, answer: region.answer }, ...baseFaqItems]
     : faqItems
 
   useEffect(() => {
