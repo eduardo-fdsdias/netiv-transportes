@@ -106,16 +106,20 @@ const SITE = 'https://netivtransportes.com.br'
 
 const localRegionPages = regions.filter((item) => item.slug.startsWith('guincho-24h-') && item.city !== 'ABC Paulista')
 const coastRegionPages = regions.filter((item) => item.slug.startsWith('guincho-para-'))
+const nearMeCoastPages = regions.filter((item) => item.slug.startsWith('guincho-perto-de-mim-'))
 
 export function GuinchoLandingPage({ pathname = '/guincho-agora' }: GuinchoLandingPageProps) {
   const [menuOpen, setMenuOpen] = useState(false)
   const [attribution, setAttribution] = useState<TrafficAttribution>(DEFAULT_ATTRIBUTION)
   const normalizedPath = pathname.replace(/\/$/, '')
   const region = regions.find((item) => `/${item.slug}` === normalizedPath)
-  const isCoastRoute = Boolean(region?.slug.startsWith('guincho-para-'))
+  const isNearMeCoast = Boolean(region?.slug.startsWith('guincho-perto-de-mim-'))
+  const isCoastRoute = Boolean(region?.slug.startsWith('guincho-para-')) || isNearMeCoast
   const isAbcPage = region?.slug === 'guincho-24h-abc-paulista' || region?.slug === 'guincho-perto-de-mim'
   const heroTitle = region
-    ? isCoastRoute
+    ? isNearMeCoast
+      ? `Guincho perto de mim ${region.city === 'Serra de Santos' ? 'na' : 'em'} ${region.city}`
+      : isCoastRoute
       ? `Guincho para ${region.city}`
       : isAbcPage
         ? 'Guincho 24h no ABC Paulista'
@@ -356,7 +360,7 @@ export function GuinchoLandingPage({ pathname = '/guincho-agora' }: GuinchoLandi
               </li>
               <li>
                 <span className="tow-step-number" aria-hidden="true">3</span>
-                <h3>{isCoastRoute ? 'Rota combinada com você' : 'Chegamos até você*'}</h3>
+                <h3>{isCoastRoute ? 'Rota combinada com você' : 'Chegamos até você'}</h3>
                 <p>{isCoastRoute ? 'Data, horário e previsão de chegada são confirmados no atendimento.' : 'Com guincho plataforma próprio, direto no local do veículo.'}</p>
               </li>
             </ol>
@@ -364,7 +368,6 @@ export function GuinchoLandingPage({ pathname = '/guincho-agora' }: GuinchoLandi
               <a className="tow-cta tow-cta-call tow-cta-inline" href={PHONE_TEL} onClick={() => trackContact('phone', 'steps')}>
                 <Phone aria-hidden="true" fill="currentColor" strokeWidth={0} /> <span>Ligar agora · {PHONE_DISPLAY.replace('+55 ', '')}</span>
               </a>
-              {!isCoastRoute && <small>*Média de chegada dos nossos atendimentos.</small>}
             </div>
           </div>
         </section>
@@ -422,6 +425,10 @@ export function GuinchoLandingPage({ pathname = '/guincho-agora' }: GuinchoLandi
               <div className="tow-route-links" aria-label="Rotas para o litoral">
                 <strong>Rotas para o litoral:</strong>
                 {coastRegionPages.map((item) => <a key={item.slug} href={`${BASE_PATH}${item.slug}/`}>{item.city}</a>)}
+              </div>
+              <div className="tow-route-links" aria-label="Guincho perto de mim no litoral">
+                <strong>Guincho perto de mim no litoral:</strong>
+                {nearMeCoastPages.map((item) => <a key={item.slug} href={`${BASE_PATH}${item.slug}/`}>{item.city}</a>)}
               </div>
             </div>
           </div>

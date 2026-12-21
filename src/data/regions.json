@@ -193,5 +193,187 @@
     ],
     "question": "Escolher minha cidade garante um guincho próximo?",
     "answer": "Não. A escolha personaliza sua solicitação, sem rastrear você ou o guincho. Nossa equipe confirma a possibilidade de atendimento e a previsão após receber sua localização exata."
+  },
+  {
+    "slug": "guincho-para-bertioga",
+    "city": "Bertioga",
+    "title": "Guincho para Bertioga",
+    "description": "Transporte de carros, motos e veículos leves entre o ABC Paulista e Bertioga sob consulta de rota e disponibilidade. Informe origem, destino e modelo para orçamento.",
+    "heading": "Rota ABC–Bertioga sob consulta",
+    "paragraphs": [
+      "A Netiv avalia o transporte de carros, motos e utilitários leves entre o ABC Paulista e Bertioga. A base fica em São Bernardo do Campo; não anunciamos base local nem chegada imediata em Bertioga.",
+      "Por ser uma rota mais longa, valor e previsão dependem da distância, do trânsito e da disponibilidade no dia. Informe origem, destino, modelo do veículo e data desejada para consultar a rota antes de qualquer saída."
+    ],
+    "question": "Posso solicitar um guincho para levar meu veículo a Bertioga?",
+    "answer": "Sim, essa rota pode ser consultada. A realização depende da disponibilidade e das condições do transporte; valor e previsão são combinados antes da confirmação."
+  },
+  {
+    "slug": "guincho-para-mongagua",
+    "city": "Mongaguá",
+    "title": "Guincho para Mongaguá",
+    "description": "Transporte de carros, motos e veículos leves entre o ABC Paulista e Mongaguá sob consulta de rota e disponibilidade. Informe origem, destino e modelo para orçamento.",
+    "heading": "Rota ABC–Mongaguá sob consulta",
+    "paragraphs": [
+      "A Netiv avalia o transporte de carros, motos e utilitários leves entre o ABC Paulista e Mongaguá. A base fica em São Bernardo do Campo; não anunciamos base local nem chegada imediata em Mongaguá.",
+      "Por ser uma rota mais longa, valor e previsão dependem da distância, do trânsito e da disponibilidade no dia. Informe origem, destino, modelo do veículo e data desejada para consultar a rota antes de qualquer saída."
+    ],
+    "question": "Posso solicitar um guincho para levar meu veículo a Mongaguá?",
+    "answer": "Sim, essa rota pode ser consultada. A realização depende da disponibilidade e das condições do transporte; valor e previsão são combinados antes da confirmação."
+  },
+  {
+    "slug": "guincho-para-itanhaem",
+    "city": "Itanhaém",
+    "title": "Guincho para Itanhaém",
+    "description": "Transporte de carros, motos e veículos leves entre o ABC Paulista e Itanhaém sob consulta de rota e disponibilidade. Informe origem, destino e modelo para orçamento.",
+    "heading": "Rota ABC–Itanhaém sob consulta",
+    "paragraphs": [
+      "A Netiv avalia o transporte de carros, motos e utilitários leves entre o ABC Paulista e Itanhaém. A base fica em São Bernardo do Campo; não anunciamos base local nem chegada imediata em Itanhaém.",
+      "Por ser uma rota mais longa, valor e previsão dependem da distância, do trânsito e da disponibilidade no dia. Informe origem, destino, modelo do veículo e data desejada para consultar a rota antes de qualquer saída."
+    ],
+    "question": "Posso solicitar um guincho para levar meu veículo a Itanhaém?",
+    "answer": "Sim, essa rota pode ser consultada. A realização depende da disponibilidade e das condições do transporte; valor e previsão são combinados antes da confirmação."
+  },
+  {
+    "slug": "guincho-para-sao-sebastiao",
+    "city": "São Sebastião",
+    "title": "Guincho para São Sebastião",
+    "description": "Transporte de carros, motos e veículos leves entre o ABC Paulista e São Sebastião sob consulta de rota e disponibilidade. Informe origem, destino e modelo para orçamento.",
+    "heading": "Rota ABC–São Sebastião sob consulta",
+    "paragraphs": [
+      "A Netiv avalia o transporte de carros, motos e utilitários leves entre o ABC Paulista e São Sebastião. A base fica em São Bernardo do Campo; não anunciamos base local nem chegada imediata em São Sebastião.",
+      "Por ser uma rota mais longa, valor e previsão dependem da distância, do trânsito e da disponibilidade no dia. Informe origem, destino, modelo do veículo e data desejada para consultar a rota antes de qualquer saída."
+    ],
+    "question": "Posso solicitar um guincho para levar meu veículo a São Sebastião?",
+    "answer": "Sim, essa rota pode ser consultada. A realização depende da disponibilidade e das condições do transporte; valor e previsão são combinados antes da confirmação."
+  },
+  {
+    "slug": "guincho-perto-de-mim-santos",
+    "city": "Santos",
+    "title": "Guincho perto de mim em Santos",
+    "description": "Precisa de guincho em Santos? Fale com a Netiv pelo WhatsApp ou telefone, 24h. Atendimento conforme disponibilidade; base em São Bernardo do Campo.",
+    "heading": "Guincho em Santos: consulte a disponibilidade agora",
+    "paragraphs": [
+      "Seu veículo parou em Santos? A Netiv recebe chamados 24 horas, todos os dias, e consulta a disponibilidade para a sua localização. Nossa base fica em São Bernardo do Campo e não anunciamos base local nem chegada imediata em Santos.",
+      "Informe o bairro, a rua e um ponto de referência; em área portuária ou pátio com portaria, confirme antes a autorização de entrada. Com esses dados confirmamos a disponibilidade, o valor e a previsão possível antes de qualquer saída."
+    ],
+    "question": "Vocês atendem em Santos?",
+    "answer": "Sim, consultamos o atendimento em Santos conforme disponibilidade. Envie a localização exata, o modelo do veículo e o destino pelo WhatsApp ou telefone; valor e previsão são informados antes da saída do guincho."
+  },
+  {
+    "slug": "guincho-perto-de-mim-sao-vicente",
+    "city": "São Vicente",
+    "title": "Guincho perto de mim em São Vicente",
+    "description": "Precisa de guincho em São Vicente? Fale com a Netiv pelo WhatsApp ou telefone, 24h. Atendimento conforme disponibilidade; base em São Bernardo do Campo.",
+    "heading": "Guincho em São Vicente: consulte a disponibilidade agora",
+    "paragraphs": [
+      "Seu veículo parou em São Vicente? A Netiv recebe chamados 24 horas, todos os dias, e consulta a disponibilidade para a sua localização. Nossa base fica em São Bernardo do Campo e não anunciamos base local nem chegada imediata em São Vicente.",
+      "Informe o bairro, a rua e um ponto de referência para avaliarmos o acesso da plataforma ao local. Com esses dados confirmamos a disponibilidade, o valor e a previsão possível antes de qualquer saída."
+    ],
+    "question": "Vocês atendem em São Vicente?",
+    "answer": "Sim, consultamos o atendimento em São Vicente conforme disponibilidade. Envie a localização exata, o modelo do veículo e o destino pelo WhatsApp ou telefone; valor e previsão são informados antes da saída do guincho."
+  },
+  {
+    "slug": "guincho-perto-de-mim-guaruja",
+    "city": "Guarujá",
+    "title": "Guincho perto de mim em Guarujá",
+    "description": "Precisa de guincho em Guarujá? Fale com a Netiv pelo WhatsApp ou telefone, 24h. Atendimento conforme disponibilidade; base em São Bernardo do Campo.",
+    "heading": "Guincho em Guarujá: consulte a disponibilidade agora",
+    "paragraphs": [
+      "Seu veículo parou em Guarujá? A Netiv recebe chamados 24 horas, todos os dias, e consulta a disponibilidade para a sua localização. Nossa base fica em São Bernardo do Campo e não anunciamos base local nem chegada imediata em Guarujá.",
+      "Informe o bairro, a rua e um ponto de referência. Em ruas estreitas ou de acesso restrito, avise antes para avaliarmos o embarque. Com esses dados confirmamos a disponibilidade, o valor e a previsão possível antes de qualquer saída."
+    ],
+    "question": "Vocês atendem em Guarujá?",
+    "answer": "Sim, consultamos o atendimento em Guarujá conforme disponibilidade. Envie a localização exata, o modelo do veículo e o destino pelo WhatsApp ou telefone; valor e previsão são informados antes da saída do guincho."
+  },
+  {
+    "slug": "guincho-perto-de-mim-praia-grande",
+    "city": "Praia Grande",
+    "title": "Guincho perto de mim em Praia Grande",
+    "description": "Precisa de guincho em Praia Grande? Fale com a Netiv pelo WhatsApp ou telefone, 24h. Atendimento conforme disponibilidade; base em São Bernardo do Campo.",
+    "heading": "Guincho em Praia Grande: consulte a disponibilidade agora",
+    "paragraphs": [
+      "Seu veículo parou em Praia Grande? A Netiv recebe chamados 24 horas, todos os dias, e consulta a disponibilidade para a sua localização. Nossa base fica em São Bernardo do Campo e não anunciamos base local nem chegada imediata em Praia Grande.",
+      "Informe o bairro, a rua e um ponto de referência; se estiver em rodovia, acrescente a via, o quilômetro e o sentido. Com esses dados confirmamos a disponibilidade, o valor e a previsão possível antes de qualquer saída."
+    ],
+    "question": "Vocês atendem em Praia Grande?",
+    "answer": "Sim, consultamos o atendimento em Praia Grande conforme disponibilidade. Envie a localização exata, o modelo do veículo e o destino pelo WhatsApp ou telefone; valor e previsão são informados antes da saída do guincho."
+  },
+  {
+    "slug": "guincho-perto-de-mim-cubatao",
+    "city": "Cubatão",
+    "title": "Guincho perto de mim em Cubatão",
+    "description": "Precisa de guincho em Cubatão? Fale com a Netiv pelo WhatsApp ou telefone, 24h. Atendimento conforme disponibilidade; base em São Bernardo do Campo.",
+    "heading": "Guincho em Cubatão: consulte a disponibilidade agora",
+    "paragraphs": [
+      "Seu veículo parou em Cubatão? A Netiv recebe chamados 24 horas, todos os dias, e consulta a disponibilidade para a sua localização. Nossa base fica em São Bernardo do Campo e não anunciamos base local nem chegada imediata em Cubatão.",
+      "Se o veículo estiver em empresa, pátio ou trecho das rodovias Anchieta e Imigrantes, informe o ponto exato e as regras de acesso do local. Com esses dados confirmamos a disponibilidade, o valor e a previsão possível antes de qualquer saída."
+    ],
+    "question": "Vocês atendem em Cubatão?",
+    "answer": "Sim, consultamos o atendimento em Cubatão conforme disponibilidade. Envie a localização exata, o modelo do veículo e o destino pelo WhatsApp ou telefone; valor e previsão são informados antes da saída do guincho."
+  },
+  {
+    "slug": "guincho-perto-de-mim-serra-de-santos",
+    "city": "Serra de Santos",
+    "title": "Guincho perto de mim na Serra de Santos",
+    "description": "Precisa de guincho na Serra de Santos? Fale com a Netiv pelo WhatsApp ou telefone, 24h. Atendimento conforme disponibilidade; base em São Bernardo do Campo.",
+    "heading": "Guincho na Serra de Santos: consulte a disponibilidade agora",
+    "paragraphs": [
+      "Seu veículo parou na Serra de Santos? A Netiv recebe chamados 24 horas, todos os dias, e consulta a disponibilidade para a sua localização. Nossa base fica em São Bernardo do Campo e não anunciamos base local nem chegada imediata na Serra de Santos.",
+      "Informe a rodovia, o quilômetro e o sentido (subida ou descida). O mesmo quilômetro pode exigir acessos diferentes conforme o sentido. Com esses dados confirmamos a disponibilidade, o valor e a previsão possível antes de qualquer saída."
+    ],
+    "question": "Vocês atendem na Serra de Santos?",
+    "answer": "Sim, consultamos o atendimento na Serra de Santos conforme disponibilidade. Envie a localização exata, o modelo do veículo e o destino pelo WhatsApp ou telefone; valor e previsão são informados antes da saída do guincho."
+  },
+  {
+    "slug": "guincho-perto-de-mim-bertioga",
+    "city": "Bertioga",
+    "title": "Guincho perto de mim em Bertioga",
+    "description": "Precisa de guincho em Bertioga? Fale com a Netiv pelo WhatsApp ou telefone, 24h. Atendimento conforme disponibilidade; base em São Bernardo do Campo.",
+    "heading": "Guincho em Bertioga: consulte a disponibilidade agora",
+    "paragraphs": [
+      "Seu veículo parou em Bertioga? A Netiv recebe chamados 24 horas, todos os dias, e consulta a disponibilidade para a sua localização. Nossa base fica em São Bernardo do Campo e não anunciamos base local nem chegada imediata em Bertioga.",
+      "Informe o bairro, a rua ou a rodovia, o quilômetro e o sentido, além de um ponto de referência. Como Bertioga fica mais distante da nossa base, o valor e a previsão são combinados antes de qualquer saída, sem promessa de horário que não possa ser cumprido."
+    ],
+    "question": "Vocês atendem em Bertioga?",
+    "answer": "Sim, consultamos o atendimento em Bertioga conforme disponibilidade. Envie a localização exata, o modelo do veículo e o destino pelo WhatsApp ou telefone; valor e previsão são informados antes da saída do guincho."
+  },
+  {
+    "slug": "guincho-perto-de-mim-mongagua",
+    "city": "Mongaguá",
+    "title": "Guincho perto de mim em Mongaguá",
+    "description": "Precisa de guincho em Mongaguá? Fale com a Netiv pelo WhatsApp ou telefone, 24h. Atendimento conforme disponibilidade; base em São Bernardo do Campo.",
+    "heading": "Guincho em Mongaguá: consulte a disponibilidade agora",
+    "paragraphs": [
+      "Seu veículo parou em Mongaguá? A Netiv recebe chamados 24 horas, todos os dias, e consulta a disponibilidade para a sua localização. Nossa base fica em São Bernardo do Campo e não anunciamos base local nem chegada imediata em Mongaguá.",
+      "Informe o bairro, a rua ou a rodovia, o quilômetro e o sentido, além de um ponto de referência. Como Mongaguá fica mais distante da nossa base, o valor e a previsão são combinados antes de qualquer saída, sem promessa de horário que não possa ser cumprido."
+    ],
+    "question": "Vocês atendem em Mongaguá?",
+    "answer": "Sim, consultamos o atendimento em Mongaguá conforme disponibilidade. Envie a localização exata, o modelo do veículo e o destino pelo WhatsApp ou telefone; valor e previsão são informados antes da saída do guincho."
+  },
+  {
+    "slug": "guincho-perto-de-mim-itanhaem",
+    "city": "Itanhaém",
+    "title": "Guincho perto de mim em Itanhaém",
+    "description": "Precisa de guincho em Itanhaém? Fale com a Netiv pelo WhatsApp ou telefone, 24h. Atendimento conforme disponibilidade; base em São Bernardo do Campo.",
+    "heading": "Guincho em Itanhaém: consulte a disponibilidade agora",
+    "paragraphs": [
+      "Seu veículo parou em Itanhaém? A Netiv recebe chamados 24 horas, todos os dias, e consulta a disponibilidade para a sua localização. Nossa base fica em São Bernardo do Campo e não anunciamos base local nem chegada imediata em Itanhaém.",
+      "Informe o bairro, a rua ou a rodovia, o quilômetro e o sentido, além de um ponto de referência. Como Itanhaém fica mais distante da nossa base, o valor e a previsão são combinados antes de qualquer saída, sem promessa de horário que não possa ser cumprido."
+    ],
+    "question": "Vocês atendem em Itanhaém?",
+    "answer": "Sim, consultamos o atendimento em Itanhaém conforme disponibilidade. Envie a localização exata, o modelo do veículo e o destino pelo WhatsApp ou telefone; valor e previsão são informados antes da saída do guincho."
+  },
+  {
+    "slug": "guincho-perto-de-mim-sao-sebastiao",
+    "city": "São Sebastião",
+    "title": "Guincho perto de mim em São Sebastião",
+    "description": "Precisa de guincho em São Sebastião? Fale com a Netiv pelo WhatsApp ou telefone, 24h. Atendimento conforme disponibilidade; base em São Bernardo do Campo.",
+    "heading": "Guincho em São Sebastião: consulte a disponibilidade agora",
+    "paragraphs": [
+      "Seu veículo parou em São Sebastião? A Netiv recebe chamados 24 horas, todos os dias, e consulta a disponibilidade para a sua localização. Nossa base fica em São Bernardo do Campo e não anunciamos base local nem chegada imediata em São Sebastião.",
+      "Informe o bairro, a rua ou a rodovia, o quilômetro e o sentido, além de um ponto de referência. Como São Sebastião fica mais distante da nossa base, o valor e a previsão são combinados antes de qualquer saída, sem promessa de horário que não possa ser cumprido."
+    ],
+    "question": "Vocês atendem em São Sebastião?",
+    "answer": "Sim, consultamos o atendimento em São Sebastião conforme disponibilidade. Envie a localização exata, o modelo do veículo e o destino pelo WhatsApp ou telefone; valor e previsão são informados antes da saída do guincho."
   }
 ]
