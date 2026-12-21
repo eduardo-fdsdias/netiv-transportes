@@ -105,7 +105,7 @@ export const readTrafficAttribution = (): TrafficAttribution => {
 }
 
 const QUALIFY_DETAILS =
-  " Preciso de um guincho.\n\nOrigem (onde está o veículo):\nDestino (para onde levar):\nVeículo (marca, modelo e ano):"
+  " Preciso de um guincho.\n\nOrigem (onde está o veículo):\nDestino (para onde levar):\nVeículo (modelo e ano):"
 
 export const whatsAppSourceMessage = (attribution: TrafficAttribution): string => {
   const value = attribution.analyticsValue
