@@ -118,7 +118,7 @@ export function GuinchoLandingPage({ pathname = '/guincho-agora' }: GuinchoLandi
   const isAbcPage = region?.slug === 'guincho-24h-abc-paulista' || region?.slug === 'guincho-perto-de-mim'
   const heroTitle = region
     ? isNearMeCoast
-      ? `Guincho perto de mim ${region.city === 'Serra de Santos' ? 'na' : 'em'} ${region.city}`
+      ? `Guincho perto de mim ${['Serra de Santos', 'Baixada Santista'].includes(region.city) ? 'na' : 'em'} ${region.city}`
       : isCoastRoute
       ? `Guincho para ${region.city}`
       : isAbcPage
