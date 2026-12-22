@@ -191,7 +191,7 @@ export function GuinchoLandingPage({ pathname = '/guincho-agora' }: GuinchoLandi
         url: `${SITE}/`,
         image: new URL(atendimentoUtilitario, SITE).href,
         logo: `${SITE}/favicon.svg`,
-        telephone: '+55 11 95027-7401',
+        telephone: '+55 11 94371-9022',
         taxID: CNPJ,
         sameAs: [INSTAGRAM_URL],
         priceRange: '$$',
